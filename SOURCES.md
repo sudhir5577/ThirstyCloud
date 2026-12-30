@@ -1,0 +1,16 @@
+# Source register • accessed 30 December 2026
+The raw CSVs are selected factual transcriptions from web-readable tables, not full downloads. Original PDFs were unavailable to local Python. Unless indicated, no open reuse licence verified. Source owners retain rights. Check before redistributing originals.
+
+- groundwater.csv • Karnataka CGWB 2024 Annexure V https://cgwb.gov.in/cgwbpnm/public/uploads/documents/17482455401275100516file.pdf and Tamil Nadu Ministry of Jal Shakti 2024 assessment, Lok Sabha reply 13 Feb 2025 Annexure I https://www.cwc.gov.in/sites/default/files/usq-1388-merge.pdf#page=41 • government publications. Stage in percent.
+- imd.csv • India Meteorological Department, Climatological Tables 1991–2020 https://imdpune.gov.in/library/public/Climatological%20Tables%201991-2020.pdf • station annual mean daily maximum °C and observation I relative humidity %, degrees and minutes as printed. Chennai Meenambakkam, Coimbatore and Tiruchirapalli airports, Bengaluru and Madurai city. Short station labels in CSV. Some stations may have shorter records. Coordinates approximate, unsuitable for parcel identification.
+- cea.csv • CEA 31 March 2025 allocation including central and joint shares, MW https://www.cea.nic.in/api/dashboardReports/view-pdf/en/3983148d-a16a-4d84-9c79-2e50b3c87693 • state subtotal rows. Hydro included in renewables.
+- locations.csv • STT GDC India FY2025 ESG report p4 https://assets.sttelemediagdc.com/sttgdc/global_en/public/2026-03/STT-GDC-India-ESG-Report-FY2025.pdf • company publication, incomplete market list, not facility addresses.
+- Water scenario • LBNL 2024 US Data Center Energy Usage Report p48 https://eta-publications.lbl.gov/sites/default/files/2024-12/lbnl-2024-united-states-data-center-energy-usage-report_1.pdf#page=48 • US aggregate WUE just above 0.36 L/kWh through 2023 and scenario levels 0.45–0.48. Use rounded 0.36–0.48 as illustrative anchors, not site extremes or Indian benchmarks.
+- boundaries_metadata.json • https://www.geoboundaries.org/api/current/gbOpen/IND/ADM2/ • geoBoundaries 2021 Pathways Data / LG Directory ODbL 1.0. API metadata only. Simplified GeoJSON inaccessible. Map uses IMD stations.
+- Unused sources, no data licensed or copied. NASA https://power.larc.nasa.gov/api/temporal/climatology/point (host and API DNS failed), WRI https://datasets.wri.org/datasets/aqueduct-global-maps-40-data (DNS failed, web returned iframe only). No stress substitution.
+
+## Expansion | 30 December 2026
+- CGWB National Compilation 2024 district tables for Kerala, Maharashtra, Madhya Pradesh and Rajasthan https://cgwb.gov.in/cgwbpnm/public/uploads/documents/17387543101433268167file.pdf . cgwb_check.csv contains extraction and extractable volumes in hectare-metres. Government publication, open licence unverified.
+- CEA March 2025 allocation report https://www.cea.nic.in/api/dashboardReports/view-pdf/en/b3462639-d29d-41ba-a56d-d16d063cd86c . State subtotals in MW. Government publication, open licence unverified.
+- Additional IMD stations use the same 1991-2020 tables above. Station and district spellings are crosswalked in Python.
+- Optional online tiles https://tile.openstreetmap.org/ use OpenStreetMap contributor data under ODbL 1.0. No tiles are distributed. https://www.openstreetmap.org/copyright

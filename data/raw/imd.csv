@@ -1,0 +1,54 @@
+State,Station,LatD,LatM,LonD,LonM,Tmax,RH
+Karnataka,Bengaluru,12,58,77,35,29.8,80
+Karnataka,Chitradurga,14,8,76,15,31,76
+Karnataka,Dharwad,15,29,74,59,30.7,73
+Karnataka,Hassan,12,30,76,12,29.3,82
+Karnataka,Koppal,15,12,76,0,32.2,80
+Karnataka,Mandya,12,18,76,30,31.1,80
+Karnataka,Mysore,12,6,76,24,30.4,82
+Karnataka,Raichur,16,6,77,20,34.2,64
+Tamil Nadu,Chennai,13,0,80,11,33.7,75
+Tamil Nadu,Coimbatore,11,2,77,3,32.5,79
+Tamil Nadu,Cuddalore,11,46,79,46,33.2,79
+Tamil Nadu,Dharmapuri,12,8,78,2,32.7,74
+Tamil Nadu,Erode,11,29,77,46,35,67
+Tamil Nadu,Madurai,9,55,78,7,34.5,
+Tamil Nadu,Nagapattinam,10,46,79,51,33.1,80
+Tamil Nadu,Salem,11,39,78,10,34,76
+Tamil Nadu,Tiruchirapalli,10,46,78,43,34.5,73
+Tamil Nadu,Vellore,12,55,79,9,33.9,79
+Maharashtra,Gondia,21,31,80,17,33.5,69
+Maharashtra,Jalgaon,21,3,75,34,34.5,68
+Maharashtra,Kolhapur,16,42,74,14,31.2,79
+Maharashtra,Nagpur,21,6,79,3,34.0,64
+Maharashtra,Nashik,19,58,73,49,31.6,73
+Maharashtra,Pune,18,32,73,51,31.9,75
+Maharashtra,Ratnagiri,16,59,73,20,31.6,75
+Maharashtra,Sangli,16,51,74,36,32.6,79
+Maharashtra,Wardha,20,40,78,35,33.9,64
+Maharashtra,Yavatmal,20,24,78,9,32.5,57
+Madhya Pradesh,Chhindwara,22,6,79,0,30.0,70
+Madhya Pradesh,Damoh,23,50,79,27,32.7,62
+Madhya Pradesh,Datia,25,40,78,28,33.0,67
+Madhya Pradesh,Guna,24,39,77,19,32.6,63
+Madhya Pradesh,Gwalior,26,14,78,15,32.8,67
+Madhya Pradesh,Indore,22,43,75,48,32.1,61
+Madhya Pradesh,Jabalpur,23,12,79,57,31.8,66
+Madhya Pradesh,Khandwa,21,50,76,22,33.7,60
+Madhya Pradesh,Khargone,21,49,75,37,34.6,69
+Madhya Pradesh,Mandla,22,35,80,22,32.0,72
+Madhya Pradesh,Rajgarh,24,0,76,43,33.3,66
+Madhya Pradesh,Ratlam,23,19,75,3,31.9,61
+Madhya Pradesh,Rewa,24,32,81,18,32.3,62
+Madhya Pradesh,Tikamgarh,24,46,78,50,32.9,63
+Madhya Pradesh,Ujjain,23,11,75,47,32.5,71
+Madhya Pradesh,Umaria,23,32,80,53,32.3,69
+Rajasthan,Bharatpur,27,13,77,30,32.3,68
+Rajasthan,Churu,28,15,74,55,34.3,64
+Rajasthan,Jaipur,26,49,75,48,32.5,59
+Rajasthan,Jaisalmer,26,54,70,55,34.4,62
+Rajasthan,Jodhpur,26,18,73,1,34.0,56
+Rajasthan,Kota,25,9,75,51,33.1,55
+Kerala,Kannur,11,50,75,20,32.5,80
+Kerala,Kottayam,9,32,76,36,32.2,86
+Kerala,Kozhikode,11,15,75,47,32.3,83

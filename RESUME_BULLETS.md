@@ -1,0 +1,3 @@
+- Built a Python pipeline joining groundwater, climate and power data for 51 districts across six Indian states and independently recomputed 35 extraction ratios.
+- Tested 1,000 random weight combinations and identified four risk profiles using k-means. Hassan ranked first in 81.6% of trials.
+- Developed an interactive geographical dashboard with district comparisons and a water simulator estimating 864,000–1,152,000 litres per day for a 100 MW IT load.
